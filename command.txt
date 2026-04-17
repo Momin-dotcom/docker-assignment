@@ -1,0 +1,29 @@
+# Train model
+python train.py
+
+# Run API
+python app.py
+
+# Build docker image
+docker build -t ml-api .
+
+# List images
+docker images
+
+# Run container
+docker run -p 5000:5000 ml-api
+
+# Login
+docker login
+
+# Tag image
+docker tag ml-api yourusername/ml-api
+
+# Push image
+docker push yourusername/ml-api
+
+# Pull image
+docker pull yourusername/ml-api
+
+# Run pulled image
+docker run -p 5000:5000 yourusername/ml-api
